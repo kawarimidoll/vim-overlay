@@ -39,11 +39,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796307004,
-        "narHash": "sha256-sIqF3AGEo0BfrfsKxVQ5jdtEAwMInffjfJ5QCdL83lw=",
+        "lastModified": 1796739320,
+        "narHash": "sha256-rBwpUr767wnbGsb/7X+EfDzkbY//HPduw1gSK2M5jGI=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "9166c1c574e359658c018c4a8a852ded7e553a18",
+        "rev": "9215894a320ddc5c43b6bae70a5aee66b7fe061a",
         "type": "github"
       },
       "original": {
@@ -63,11 +63,11 @@
     "vim-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796761852,
-        "narHash": "sha256-qTFWtKpVEjr5z/EBq8NiR2oD3a1LyccTt0rgz1HfcqQ=",
+        "lastModified": 1796851490,
+        "narHash": "sha256-TQDkH2GmvlvqG+jXu3njHAlD61NFYEkjOnhGDcH0A4Y=",
         "owner": "vim",
         "repo": "vim",
-        "rev": "9022b9e6fe46817d42f62bf32a047a0c37aca3cf",
+        "rev": "5c8595493f0a9f93e1283fafb1f4b444f56b3581",
         "type": "github"
       },
       "original": {
