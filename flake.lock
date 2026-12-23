@@ -63,11 +63,11 @@
     "vim-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797870417,
-        "narHash": "sha256-PVMttbFXMPYPNDZlYEKq0V6bsnFLPQBQptufDCHB77g=",
+        "lastModified": 1797957014,
+        "narHash": "sha256-RWlbN/w8mu5OzYzNFS2dfwFbgzXQ7eL5EFHnjkcYMe8=",
         "owner": "vim",
         "repo": "vim",
-        "rev": "ee9434ead6e04fd7fe0a95e71835e9782f7baa40",
+        "rev": "8e77710b896cf564d52c23a251fa48214d57683d",
         "type": "github"
       },
       "original": {
